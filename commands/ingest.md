@@ -37,6 +37,18 @@ Run /ingest with a valid path to a file in your project.
 ```
 Then stop.
 
+**3.5. Check for duplicate ingest**
+
+Use Read to read `log.md`. If the source filename (just the basename, e.g.,
+`paper.md`) appears in a `##` heading in log.md, output:
+
+```
+`<filename>` has already been ingested (see log.md for details).
+To re-ingest, delete the relevant entry from log.md first.
+```
+
+Then stop.
+
 ## Launch Agent
 
 All validations passed. Launch the `wiki-ingest-agent` subagent with the filepath as context:

@@ -12,7 +12,7 @@ Set up the LLM Wiki structure in the current project directory.
 
 **1. Guard: check if wiki already exists**
 
-Run Glob for `wiki/` or `CLAUDE.md` in the current directory. If either exists, output:
+Use Glob to check for `CLAUDE.md` or `index.md` in the current directory. If either exists, output:
 
 ```
 Wiki already initialized (found existing wiki/ or CLAUDE.md).
@@ -86,7 +86,7 @@ Every wiki page must follow this structure:
 
 ## Sources
 
-- [source-filename](../sources/source-filename.ext)
+- [source-filename](../../sources/source-filename.ext)
 ```
 
 Cross-references use relative links: `[Concept Name](../concepts/concept-name.md)`

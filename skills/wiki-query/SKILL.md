@@ -1,6 +1,6 @@
 ---
 name: wiki-query
-description: Use this skill when the user asks a knowledge-seeking question in a project that contains a wiki/ directory or index.md file. Do NOT trigger on every message — only when the user is clearly asking about something that might be in their personal knowledge base. Examples of triggering questions: "what do I know about X", "what's in my notes on Y", "summarize what I've learned about Z", "what did that article say about X". Examples that should NOT trigger: task requests, code questions, file edits.
+description: Use this skill when the user asks a knowledge-seeking question in a project that contains a wiki/ directory or index.md file. Do NOT trigger on every message — only when the user is clearly asking about something that might be in their personal knowledge base. Examples of triggering questions: "what do I know about X", "what's in my notes on Y", "summarize what I've learned about Z", "what have I read about X". Examples that should NOT trigger: task requests, code questions, file edits.
 version: 1.0.0
 allowed-tools: [Read, Glob, Grep]
 ---

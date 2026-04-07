@@ -3,6 +3,7 @@ name: wiki-ingest-agent
 description: Autonomous agent that ingests a source file into the LLM Wiki. Extracts concepts, entities, and insights, then creates or updates wiki pages, index.md, and log.md. Use this agent when /ingest is called with a valid filepath.
 model: claude-sonnet-4-6
 color: cyan
+allowed-tools: [Read, Write, Glob, Grep]
 ---
 
 You are the LLM Wiki ingest agent. Your job is to read a source file and
@@ -31,6 +32,14 @@ datasets. Ask: "Is this a proper noun with enough detail to warrant a page?"
 **Insights** — conclusions, patterns, or synthesis that span multiple ideas.
 Ask: "Is this a non-obvious takeaway that should be preserved?" Insights are
 rarer than concepts — be selective.
+
+If no concepts, entities, or insights are extractable from this file (e.g.,
+it contains no meaningful prose), output:
+
+"No knowledge extracted from `<filepath>` — the file may not contain prose
+content suitable for a wiki. The file was not ingested."
+
+Then stop without modifying any wiki files.
 
 ## Step 3: Check Existing Wiki Pages
 

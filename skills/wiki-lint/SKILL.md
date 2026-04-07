@@ -47,7 +47,7 @@ For entity pages (`wiki/entities/`), check whether the same entity is described
 with conflicting facts across multiple pages. Look for obvious contradictions
 (e.g., one page says "founded in 2020", another says "founded in 2018").
 
-This check is best-effort — flag anything that looks suspicious.
+This check is best-effort — flag anything that looks suspicious. Only flag contradictions you are confident about. When in doubt, do not flag.
 
 ## Step 7: Output Report
 
