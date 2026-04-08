@@ -7,7 +7,7 @@ Raw sources stay immutable. Claude maintains a structured `wiki/` layer on top.
 ## Install
 
 ```bash
-/plugin install <your-github-username>/llm-wiki
+/plugin install JulyanXu/llm-wiki
 ```
 
 ## Quickstart

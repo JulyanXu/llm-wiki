@@ -3,11 +3,11 @@
   "description": "Personal knowledge base for Claude Code — ingest sources, auto-query your wiki, keep it clean.",
   "version": "1.0.0",
   "author": {
-    "name": "llm-wiki contributors",
-    "email": ""
+    "name": "Julyan",
+    "email": "1581085037@qq.com"
   },
-  "homepage": "https://github.com/llm-wiki/llm-wiki",
-  "repository": "https://github.com/llm-wiki/llm-wiki",
+  "homepage": "https://github.com/JulyanXu/llm-wiki",
+  "repository": "https://github.com/JulyanXu/llm-wiki",
   "license": "MIT",
   "keywords": ["wiki", "knowledge-base", "zettelkasten", "notes", "llm", "research"]
 }
